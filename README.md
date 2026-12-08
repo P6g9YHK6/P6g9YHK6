@@ -1,7 +1,7 @@
 <!-- ░▒▓ if you are reading the source: hi. you found the backdoor. ▓▒░ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:001a00,100:003b00&height=200&section=header&text=P6&fontColor=00ff41&fontSize=50&fontAlignY=38&animation=twinkling&desc=%E2%96%93%E2%96%92%E2%96%91%20self-host%20everything.%20trust%20nothing.%20%E2%96%91%E2%96%92%E2%96%93&descAlignY=62&descSize=16" alt="P6" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:001a00,100:003b00&height=200&section=header&text=P6&fontColor=00ff41&fontSize=50&fontAlignY=38&animation=twinkling&desc=%E2%96%81%E2%96%83%E2%96%85%E2%96%87%20self-host%20everything.%20trust%20nothing.%20%E2%96%87%E2%96%85%E2%96%83%E2%96%81&descAlignY=62&descSize=16" alt="P6" />
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ root@p6g9yhk6:~$ █
 
 ---
 
-<h2 align="center">▓▒░ /// TRANSMISSIONS /// ░▒▓</h2>
+<h2 align="center">⟦ ▪▪▪ /// TRANSMISSIONS /// ▪▪▪ ⟧</h2>
 
 <p align="center"><sub><code>[ intercepted from the following frequencies ]</code></sub></p>
 
@@ -91,7 +91,7 @@ root@p6g9yhk6:~$ █
 
 ---
 
-<h2 align="center">▓▒░ /// ARSENAL /// ░▒▓</h2>
+<h2 align="center">⟦ ▪▪▪ /// ARSENAL /// ▪▪▪ ⟧</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" title="Python" />
@@ -118,7 +118,7 @@ root@p6g9yhk6:~$ █
 
 ---
 
-<h2 align="center">▓▒░ /// HOMELAB /// ░▒▓</h2>
+<h2 align="center">⟦ ▪▪▪ /// HOMELAB /// ▪▪▪ ⟧</h2>
 
 <details>
 <summary align="center"><code>$ docker compose ps</code> <sub>(click to expand, sanitised for public consumption)</sub></summary>
@@ -192,7 +192,7 @@ root@p6g9yhk6:~$ █
 
 ---
 
-<h2 align="center">▓▒░ /// TELEMETRY /// ░▒▓</h2>
+<h2 align="center">⟦ ▪▪▪ /// TELEMETRY /// ▪▪▪ ⟧</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/output/stats.svg" alt="system diagnostics" />
@@ -209,7 +209,7 @@ root@p6g9yhk6:~$ █
 
 ---
 
-<h2 align="center">▓▒░ /// CONTAINMENT BREACH /// ░▒▓</h2>
+<h2 align="center">⟦ ▪▪▪ /// CONTAINMENT BREACH /// ▪▪▪ ⟧</h2>
 
 <p align="center">
   <picture>
@@ -224,7 +224,7 @@ root@p6g9yhk6:~$ █
 ---
 
 <p align="center">
-  <code>⚠ signal lost ⚠ &nbsp;▓▒░ connection terminated ░▒▓&nbsp; ⚠ signal lost ⚠</code>
+  <code>⚠ signal lost ⚠ &nbsp;⟦ ▪▪▪ connection terminated ▪▪▪ ⟧&nbsp; ⚠ signal lost ⚠</code>
 </p>
 
 <p align="center">
