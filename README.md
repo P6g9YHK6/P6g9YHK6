@@ -136,7 +136,7 @@ root@p6g9yhk6:~$ █
   <a href="https://github.com/Unpackerr/unpackerr"><img src="https://img.shields.io/badge/Unpackerr-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
   <a href="https://github.com/Suwayomi/Suwayomi-Server"><img src="https://img.shields.io/badge/Suwayomi-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
   <a href="https://github.com/SamTV12345/PodFetch"><img src="https://img.shields.io/badge/Podfetch-000000?style=for-the-badge&logo=podcastindex&logoColor=00ff41" /></a>
-  <a href="https://github.com/guillevc/yubal"><img src="https://img.shields.io/badge/yubal-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
+  <a href="https://github.com/P6g9YHK6/yubal"><img src="https://img.shields.io/badge/yubal-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
 </p>
 
 <p align="center">
@@ -163,10 +163,8 @@ root@p6g9yhk6:~$ █
 <p align="center">
   <sub><code>network / edge</code></sub><br/>
   <a href="https://github.com/fosrl/pangolin"><img src="https://img.shields.io/badge/Pangolin-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/traefik/traefik"><img src="https://img.shields.io/badge/Traefik-000000?style=for-the-badge&logo=traefikproxy&logoColor=00ff41" /></a>
   <a href="https://github.com/crowdsecurity/crowdsec"><img src="https://img.shields.io/badge/CrowdSec-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
   <a href="https://github.com/AdguardTeam/AdGuardHome"><img src="https://img.shields.io/badge/AdGuard%20Home-000000?style=for-the-badge&logo=adguard&logoColor=00ff41" /></a>
-  <a href="https://github.com/WireGuard/wireguard-tools"><img src="https://img.shields.io/badge/WireGuard-000000?style=for-the-badge&logo=wireguard&logoColor=00ff41" /></a>
   <a href="https://github.com/lemker/unifi-os-server"><img src="https://img.shields.io/badge/UniFi%20OS-000000?style=for-the-badge&logo=ubiquiti&logoColor=00ff41" /></a>
 </p>
 
