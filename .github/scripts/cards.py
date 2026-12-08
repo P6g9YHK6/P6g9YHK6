@@ -132,15 +132,16 @@ def frame(width, height, title, inner):
 """
 
 
-def stats_card(u):
+def stats_card(u, merged):
     cc = u["contributionsCollection"]
+    year = [d["date"] for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
     repos = [r for r in u["repositories"]["nodes"] if not r["isFork"]]
     rows = [
         ("stars.collected", sum(r["stargazerCount"] for r in u["repositories"]["nodes"])),
         ("commits.this_year", cc["totalCommitContributions"] + cc["restrictedContributionsCount"]),
         ("pull_requests", cc["totalPullRequestContributions"]),
         ("issues.opened", cc["totalIssueContributions"]),
-        ("contributions.365d", cc["contributionCalendar"]["totalContributions"]),
+        ("contributions.365d", sum(merged.get(d, 0) for d in year)),
         ("repos.original", len(repos)),
         ("agents.following", u["followers"]["totalCount"]),
     ]
@@ -187,9 +188,9 @@ def langs_card(u):
     return frame(350, 260, "▓▒░ payload composition", "\n".join(out))
 
 
-def activity_card(u):
+def activity_card(u, merged):
     days = [d for w in u["contributionsCollection"]["contributionCalendar"]["weeks"] for d in w["contributionDays"]][-91:]
-    counts = [d["contributionCount"] for d in days]
+    counts = [merged.get(d["date"], 0) for d in days]
     peak = max(counts) or 1
     width, height = 860, 250
     left, right, top, bottom = 50, 20, 70, 210
@@ -265,9 +266,9 @@ def main():
         days[d] = days.get(d, 0) + c
     os.makedirs(out, exist_ok=True)
     cards = (
-        ("stats.svg", stats_card(u)),
+        ("stats.svg", stats_card(u, days)),
         ("langs.svg", langs_card(u)),
-        ("activity.svg", activity_card(u)),
+        ("activity.svg", activity_card(u, days)),
         ("streak.svg", streak_card(days)),
     )
     for name, svg in cards:

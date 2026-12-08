@@ -194,6 +194,8 @@ root@p6g9yhk6:~$ █
 
 <h2 align="center">⟦ ▪▪▪ /// TELEMETRY /// ▪▪▪ ⟧</h2>
 
+<p align="center"><sub><code>[ readings include private and self-hosted contributions, which github's default graph leaves out. the snake only eats github. ]</code></sub></p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/output/stats.svg" alt="system diagnostics" />
   <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/output/langs.svg" alt="payload composition" />
