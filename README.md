@@ -200,7 +200,7 @@ root@p6g9yhk6:~$ █
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=P6g9YHK6&background=0d1117&ring=00ff41&fire=ff0040&currStreakLabel=00ff41&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681&stroke=003b00&hide_border=true" />
+  <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/output/streak.svg" alt="uptime" />
 </p>
 
 <p align="center">

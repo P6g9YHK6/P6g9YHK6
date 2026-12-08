@@ -2,11 +2,14 @@
 # generates the green terminal stat cards used in the profile README
 # usage: GITHUB_TOKEN=... python3 cards.py <user> <out_dir>
 
+import datetime
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 from html import escape
+from zoneinfo import ZoneInfo
 
 BG = "#0d1117"
 GREEN = "#00ff41"
@@ -46,10 +49,31 @@ query($login: String!) {
 """
 
 
-def fetch(user, token):
+YEARS_QUERY = """
+query($login: String!) {
+  user(login: $login) { contributionsCollection { contributionYears } }
+}
+"""
+
+YEAR_QUERY = """
+query($login: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $login) {
+    contributionsCollection(from: $from, to: $to) {
+      contributionCalendar { weeks { contributionDays { date contributionCount } } }
+    }
+  }
+}
+"""
+
+TZ = ZoneInfo("Europe/Zurich")
+# daily forgejo counts, pushed here from the homelab by the streak-feed job on forgejo
+FORGEJO_DAYS = "https://raw.githubusercontent.com/{user}/{user}/forgejo-data/forgejo-days.json"
+
+
+def fetch(user, token, query=QUERY, **variables):
     req = urllib.request.Request(
         "https://api.github.com/graphql",
-        data=json.dumps({"query": QUERY, "variables": {"login": user}}).encode(),
+        data=json.dumps({"query": query, "variables": {"login": user, **variables}}).encode(),
         headers={"Authorization": f"bearer {token}", "Content-Type": "application/json"},
     )
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -57,6 +81,27 @@ def fetch(user, token):
     if "errors" in body:
         raise SystemExit(body["errors"])
     return body["data"]["user"]
+
+
+def github_days(user, token):
+    years = fetch(user, token, YEARS_QUERY)["contributionsCollection"]["contributionYears"]
+    days = {}
+    for y in years:
+        cc = fetch(user, token, YEAR_QUERY, **{"from": f"{y}-01-01T00:00:00Z", "to": f"{y}-12-31T23:59:59Z"})
+        for w in cc["contributionsCollection"]["contributionCalendar"]["weeks"]:
+            for d in w["contributionDays"]:
+                if d["contributionCount"]:
+                    days[d["date"]] = d["contributionCount"]
+    return days
+
+
+def forgejo_days(user):
+    try:
+        with urllib.request.urlopen(FORGEJO_DAYS.format(user=user), timeout=30) as r:
+            return json.load(r)
+    except (urllib.error.URLError, ValueError) as e:
+        print(f"no forgejo days, github only: {e}", file=sys.stderr)
+        return {}
 
 
 def frame(width, height, title, inner):
@@ -172,11 +217,60 @@ def activity_card(u):
     return frame(width, height, "▓▒░ signal activity", inner)
 
 
+def streaks(days, today):
+    active = sorted(datetime.date.fromisoformat(d) for d, c in days.items() if c)
+    best = (0, None, None)
+    run, start, prev = 0, None, None
+    for d in active:
+        if prev and (d - prev).days == 1:
+            run += 1
+        else:
+            run, start = 1, d
+        if run > best[0]:
+            best = (run, start, d)
+        prev = d
+    # like most streak counters, today does not break the streak until it is over
+    current = (0, None, None)
+    if prev and (today - prev).days <= 1:
+        current = (run, start, prev)
+    return current, best
+
+
+def streak_card(days):
+    current, best = streaks(days, datetime.datetime.now(TZ).date())
+    cols = [
+        (150, "total.contributions", f"{sum(days.values()):,}"),
+        (430, "streak.current", f"{current[0]}d"),
+        (710, "streak.longest", f"{best[0]}d"),
+    ]
+    out = []
+    for i, (x, label, value) in enumerate(cols):
+        hot = f";fill:{RED}" if label == "streak.current" and current[0] else ""
+        out.append(
+            f'<g class="in" style="animation-delay:{i * 150}ms">'
+            f'<text x="{x}" y="92" class="m" text-anchor="middle">&gt; {label}</text>'
+            f'<text x="{x}" y="138" class="t" text-anchor="middle" style="font-size:40px{hot}">{value}</text></g>'
+        )
+    for x in (290, 570):
+        out.append(f'<line x1="{x}" x2="{x}" y1="76" y2="148" stroke="{DIM}" stroke-dasharray="2 4"/>')
+    return frame(860, 170, "▓▒░ uptime", "\n".join(out))
+
+
 def main():
     user, out = sys.argv[1], sys.argv[2]
-    u = fetch(user, os.environ["GITHUB_TOKEN"])
+    token = os.environ["GITHUB_TOKEN"]
+    u = fetch(user, token)
+    days = github_days(user, token)
+    for d, c in forgejo_days(user).items():
+        days[d] = days.get(d, 0) + c
     os.makedirs(out, exist_ok=True)
-    for name, svg in (("stats.svg", stats_card(u)), ("langs.svg", langs_card(u)), ("activity.svg", activity_card(u))):
+    cards = (
+        ("stats.svg", stats_card(u)),
+        ("langs.svg", langs_card(u)),
+        ("activity.svg", activity_card(u)),
+        ("streak.svg", streak_card(days)),
+    )
+    for name, svg in cards:
         with open(os.path.join(out, name), "w", encoding="utf-8") as f:
             f.write(svg)
 
