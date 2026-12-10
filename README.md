@@ -70,6 +70,7 @@ root@p6g9yhk6:~$ █
 | 📰 | [**DockFeed**](https://github.com/P6g9YHK6/DockFeed) | one Atom feed with release notes for every container on your Docker host |
 | ✉️ | [**roundcube-relay_tracking**](https://github.com/P6g9YHK6/roundcube-relay_tracking) | per-recipient delivery tracking in Roundcube for 11 SMTP relays |
 | ☁️ | [**fu_cloudflare**](https://github.com/P6g9YHK6/fu_cloudflare) | Tiny Tiny RSS plugin that walks straight through Cloudflare via FlareSolverr |
+| 🖨️ | [**OctoPrint-PSUControl-HomeAssistant**](https://github.com/P6g9YHK6/OctoPrint-PSUControl-HomeAssistant) <sub>`fork`</sub> | lets OctoPrint flip the printer's power through Home Assistant. upstream died, so I adopted it. |
 | 💾 | [**UnraidBackuptoFTP**](https://gist.github.com/P6g9YHK6/03672e9ec11f87682b35286405545bc4) <sub>`gist`</sub> | tarball the Unraid boot drive and yeet it to FTP |
 
 ### `0x03` &nbsp;⟶&nbsp; SYSADMIN
@@ -88,6 +89,7 @@ root@p6g9yhk6:~$ █
 | 🎧 | [**SpotifyRipper**](https://github.com/P6g9YHK6/SpotifyRipper) <sub>`archived`</sub> | an overly complicated and overengineered mess. proudly. retired in favour of [my customised yubal fork](https://github.com/P6g9YHK6/yubal). |
 | 🎮 | [**DeadlockServerBot**](https://github.com/P6g9YHK6/DeadlockServerBot) <sub>`archived`</sub> | one of the go-to Deadlock server managers back when the game was still an open secret. retired once official servers went live. |
 | 🔳 | [**qrTOtext**](https://github.com/P6g9YHK6/qrTOtext) <sub>`archived`</sub> | screengrab ➜ QR decode ➜ clipboard, on repeat, at scale |
+| 🏷️ | [**TiletoNextcloud**](https://github.com/P6g9YHK6/TiletoNextcloud) <sub>`archived`</sub> | Tile trackers ➜ Nextcloud PhoneTrack. retired in favour of [GoogleFindMyToolsWebUi](https://github.com/P6g9YHK6/GoogleFindMyToolsWebUi). |
 
 ---
 
