@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="260" viewBox="0 0 350 260">
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#00ff41" opacity="0.04"/></pattern>
+  <style>
+    text { font-family: 'Fira Code','JetBrains Mono',Consolas,monospace; }
+    .t { fill: #00ff41; font-size: 15px; font-weight: 700; }
+    .l { fill: #c9d1d9; font-size: 13px; }
+    .v { fill: #00ff41; font-size: 13px; font-weight: 700; }
+    .m { fill: #6e7681; font-size: 11px; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    .in { animation: fade .4s ease-out backwards; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes fade { from { opacity: 0; } }
+  </style>
+</defs>
+<rect width="350" height="260" rx="8" fill="#0d1117"/>
+<rect width="350" height="260" rx="8" fill="url(#scan)"/>
+<rect x="0.5" y="0.5" width="349" height="259" rx="8" fill="none" stroke="#003b00"/>
+<circle cx="18" cy="16" r="5" fill="#ff0040"/><circle cx="34" cy="16" r="5" fill="#ffbd2e"/><circle cx="50" cy="16" r="5" fill="#00ff41"/>
+<text x="70" y="21" class="m">root@p6g9yhk6: ~</text>
+<text x="20" y="50" class="t">▓▒░ system diagnostics<tspan class="cur">_</tspan></text>
+<g class="in" style="animation-delay:0ms"><text x="20" y="82" class="l">&gt; stars.collected<tspan fill="#003b00">.........</tspan></text><text x="330" y="82" class="v" text-anchor="end">87</text></g>
+<g class="in" style="animation-delay:120ms"><text x="20" y="104" class="l">&gt; commits.this_year<tspan fill="#003b00">.......</tspan></text><text x="330" y="104" class="v" text-anchor="end">905</text></g>
+<g class="in" style="animation-delay:240ms"><text x="20" y="126" class="l">&gt; pull_requests<tspan fill="#003b00">...........</tspan></text><text x="330" y="126" class="v" text-anchor="end">56</text></g>
+<g class="in" style="animation-delay:360ms"><text x="20" y="148" class="l">&gt; issues.opened<tspan fill="#003b00">...........</tspan></text><text x="330" y="148" class="v" text-anchor="end">13</text></g>
+<g class="in" style="animation-delay:480ms"><text x="20" y="170" class="l">&gt; contributions.365d<tspan fill="#003b00">......</tspan></text><text x="330" y="170" class="v" text-anchor="end">2,722</text></g>
+<g class="in" style="animation-delay:600ms"><text x="20" y="192" class="l">&gt; repos.original<tspan fill="#003b00">..........</tspan></text><text x="330" y="192" class="v" text-anchor="end">15</text></g>
+<g class="in" style="animation-delay:720ms"><text x="20" y="214" class="l">&gt; agents.following<tspan fill="#003b00">........</tspan></text><text x="330" y="214" class="v" text-anchor="end">6</text></g>
+<text x="20" y="240" class="m">[ok] no anomalies found (lie)</text>
+</svg>

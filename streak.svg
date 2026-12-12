@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="170" viewBox="0 0 860 170">
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#00ff41" opacity="0.04"/></pattern>
+  <style>
+    text { font-family: 'Fira Code','JetBrains Mono',Consolas,monospace; }
+    .t { fill: #00ff41; font-size: 15px; font-weight: 700; }
+    .l { fill: #c9d1d9; font-size: 13px; }
+    .v { fill: #00ff41; font-size: 13px; font-weight: 700; }
+    .m { fill: #6e7681; font-size: 11px; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    .in { animation: fade .4s ease-out backwards; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes fade { from { opacity: 0; } }
+  </style>
+</defs>
+<rect width="860" height="170" rx="8" fill="#0d1117"/>
+<rect width="860" height="170" rx="8" fill="url(#scan)"/>
+<rect x="0.5" y="0.5" width="859" height="169" rx="8" fill="none" stroke="#003b00"/>
+<circle cx="18" cy="16" r="5" fill="#ff0040"/><circle cx="34" cy="16" r="5" fill="#ffbd2e"/><circle cx="50" cy="16" r="5" fill="#00ff41"/>
+<text x="70" y="21" class="m">root@p6g9yhk6: ~</text>
+<text x="20" y="50" class="t">▓▒░ uptime<tspan class="cur">_</tspan></text>
+<g class="in" style="animation-delay:0ms"><text x="150" y="92" class="m" text-anchor="middle">&gt; total.contributions</text><text x="150" y="138" class="t" text-anchor="middle" style="font-size:40px">3,335</text></g>
+<g class="in" style="animation-delay:150ms"><text x="430" y="92" class="m" text-anchor="middle">&gt; streak.current</text><text x="430" y="138" class="t" text-anchor="middle" style="font-size:40px;fill:#ff0040">63d</text></g>
+<g class="in" style="animation-delay:300ms"><text x="710" y="92" class="m" text-anchor="middle">&gt; streak.longest</text><text x="710" y="138" class="t" text-anchor="middle" style="font-size:40px">63d</text></g>
+<line x1="290" x2="290" y1="76" y2="148" stroke="#003b00" stroke-dasharray="2 4"/>
+<line x1="570" x2="570" y1="76" y2="148" stroke="#003b00" stroke-dasharray="2 4"/>
+</svg>
