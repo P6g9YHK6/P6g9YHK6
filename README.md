@@ -1,20 +1,20 @@
 <!-- ░▒▓ if you are reading the source: hi. you found the backdoor. ▓▒░ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:001a00,100:003b00&height=200&section=header&text=P6&fontColor=00ff41&fontSize=50&fontAlignY=38&animation=twinkling&desc=%E2%96%81%E2%96%83%E2%96%85%E2%96%87%20self-host%20everything.%20trust%20nothing.%20%E2%96%87%E2%96%85%E2%96%83%E2%96%81&descAlignY=62&descSize=16" alt="P6" />
+  <img src="assets/header.svg" alt="P6" />
 </p>
 
 <p align="center">
   <a href="https://github.com/P6g9YHK6">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=900&color=00FF41&center=true&vCenter=true&width=700&height=50&lines=%3E+initializing+P6g9YHK6...;%3E+sniffing+CAN+frames+on+a+2014+Tesla...;%3E+self-hosting+literally+everything...;%3E+deploying+agents+to+machines+you+forgot+about...;%3E+reverse+engineering+e-bike+batteries...;%3E+currently%3A+under+a+dashboard+with+a+laptop;%3E+status%3A+c%CC%B8o%CC%B7d%CC%B5i%CC%B8n%CC%B4g%CC%B4" alt="typing" />
+    <img src="assets/typing.svg" alt="typing" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-TERMINALLY%20ONLINE-00ff41?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/SIGNAL-%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%91-00ff41?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/THREAT%20LEVEL-HOMELAB-ff0040?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/github/followers/P6g9YHK6?label=AGENTS&style=for-the-badge&color=00ff41&labelColor=000000" />
+  <img src="https://img.shields.io/badge/STATUS-TERMINALLY%20ONLINE-00ff41?style=for-the-badge&labelColor=000000" alt="status: terminally online" />
+  <img src="https://img.shields.io/badge/SIGNAL-%E2%96%93%E2%96%93%E2%96%93%E2%96%93%E2%96%91-00ff41?style=for-the-badge&labelColor=000000" alt="signal: 4 of 5 bars" />
+  <img src="https://img.shields.io/badge/THREAT%20LEVEL-HOMELAB-ff0040?style=for-the-badge&labelColor=000000" alt="threat level: homelab" />
+  <img src="https://img.shields.io/github/followers/P6g9YHK6?label=AGENTS&style=for-the-badge&color=00ff41&labelColor=000000" alt="followers" />
 </p>
 
 ---
@@ -81,7 +81,13 @@ root@p6g9yhk6:~$ █
 | 🧩 | [**trmm-vscode**](https://github.com/P6g9YHK6/trmm-vscode) | sync Tactical RMM scripts, snippets and report templates between the API and VS Code. on the [Marketplace](https://marketplace.visualstudio.com/items?itemName=P6g9YHK6.trmm-vscode) and [Open VSX](https://open-vsx.org/extension/P6g9YHK6/trmm-vscode). |
 | 🌐 | [**rdap-ps**](https://github.com/P6g9YHK6/rdap-ps) | RDAP lookups from PowerShell, because WHOIS is dying |
 
-### `0x04` &nbsp;⟶&nbsp; ░C░H░A░O░S░
+### `0x04` &nbsp;⟶&nbsp; LAW
+
+| `>_` | transmission | what it does |
+|:---:|:---|:---|
+| ⚖️ | [**lex-helvetica**](https://github.com/P6g9YHK6/lex-helvetica) · [de](https://github.com/P6g9YHK6/lex-helvetica-de) · [fr](https://github.com/P6g9YHK6/lex-helvetica-fr) · [it](https://github.com/P6g9YHK6/lex-helvetica-it) · [rm](https://github.com/P6g9YHK6/lex-helvetica-rm) · [en](https://github.com/P6g9YHK6/lex-helvetica-en) | Swiss federal and cantonal law as git history, every version since 1564. upcoming law waits as pull requests. yes, you can git blame the constitution. [browse it](https://p6g9yhk6.github.io/lex-helvetica/). |
+
+### `0x05` &nbsp;⟶&nbsp; ░C░H░A░O░S░
 
 | `>_` | transmission | what it does |
 |:---:|:---|:---|
@@ -91,31 +97,35 @@ root@p6g9yhk6:~$ █
 | 🔳 | [**qrTOtext**](https://github.com/P6g9YHK6/qrTOtext) <sub>`archived`</sub> | screengrab ➜ QR decode ➜ clipboard, on repeat, at scale |
 | 🏷️ | [**TiletoNextcloud**](https://github.com/P6g9YHK6/TiletoNextcloud) <sub>`archived`</sub> | Tile trackers ➜ Nextcloud PhoneTrack. retired in favour of [GoogleFindMyToolsWebUi](https://github.com/P6g9YHK6/GoogleFindMyToolsWebUi). |
 
+<p align="center">
+  <a href="https://github.com/P6g9YHK6/Miroir"><img src="https://raw.githubusercontent.com/P6g9YHK6/Miroir/HEAD/graphics/hero.png" width="600" alt="Miroir streaming a phone screen to a browser" /></a>
+</p>
+
 ---
 
 <h2 align="center">⟦ ▪▪▪ /// ARSENAL /// ▪▪▪ ⟧</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" title="Python" />
-  <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" alt="Bash" title="Bash" />
-  <img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="48" alt="PowerShell" title="PowerShell" />
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" title="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" title="TypeScript" />
-  <img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" alt="PHP" title="PHP" />
+  <img src="assets/icons/python.svg" width="48" alt="Python" title="Python" />
+  <img src="assets/icons/bash.svg" width="48" alt="Bash" title="Bash" />
+  <img src="assets/icons/powershell.svg" width="48" alt="PowerShell" title="PowerShell" />
+  <img src="assets/icons/js.svg" width="48" alt="JavaScript" title="JavaScript" />
+  <img src="assets/icons/ts.svg" width="48" alt="TypeScript" title="TypeScript" />
+  <img src="assets/icons/php.svg" width="48" alt="PHP" title="PHP" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" title="Linux" />
-  <img src="https://skillicons.dev/icons?i=arch&theme=dark" width="48" alt="Arch Linux" title="Arch Linux" />
-  <img src="https://skillicons.dev/icons?i=windows&theme=dark" width="48" alt="Windows" title="Windows" />
-  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker" title="Docker" />
-  <img src="https://skillicons.dev/icons?i=raspberrypi&theme=dark" width="48" alt="Raspberry Pi" title="Raspberry Pi" />
-  <img src="https://skillicons.dev/icons?i=arduino&theme=dark" width="48" alt="Arduino" title="Arduino" />
+  <img src="assets/icons/linux.svg" width="48" alt="Linux" title="Linux" />
+  <img src="assets/icons/arch.svg" width="48" alt="Arch Linux" title="Arch Linux" />
+  <img src="assets/icons/windows.svg" width="48" alt="Windows" title="Windows" />
+  <img src="assets/icons/docker.svg" width="48" alt="Docker" title="Docker" />
+  <img src="assets/icons/raspberrypi.svg" width="48" alt="Raspberry Pi" title="Raspberry Pi" />
+  <img src="assets/icons/arduino.svg" width="48" alt="Arduino" title="Arduino" />
   <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/main/assets/esp32.svg" width="48" alt="ESP32" title="ESP32" />
-  <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="48" alt="Android Studio" title="Android Studio" />
-  <img src="https://skillicons.dev/icons?i=selenium&theme=dark" width="48" alt="Selenium" title="Selenium" />
+  <img src="assets/icons/androidstudio.svg" width="48" alt="Android Studio" title="Android Studio" />
+  <img src="assets/icons/selenium.svg" width="48" alt="Selenium" title="Selenium" />
   <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/main/assets/openapi.svg" width="48" alt="OpenAPI" title="OpenAPI" />
-  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" alt="VS Code" title="VS Code" />
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" title="Git" />
-  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="assets/icons/vscode.svg" width="48" alt="VS Code" title="VS Code" />
+  <img src="assets/icons/git.svg" width="48" alt="Git" title="Git" />
+  <img src="assets/icons/githubactions.svg" width="48" alt="GitHub Actions" title="GitHub Actions" />
 </p>
 
 ---
@@ -128,64 +138,64 @@ root@p6g9yhk6:~$ █
 
 <p align="center">
   <sub><code>media</code></sub><br/>
-  <a href="https://github.com/jellyfin/jellyfin"><img src="https://img.shields.io/badge/Jellyfin-000000?style=for-the-badge&logo=jellyfin&logoColor=00ff41" /></a>
-  <a href="https://github.com/Sonarr/Sonarr"><img src="https://img.shields.io/badge/Sonarr-000000?style=for-the-badge&logo=sonarr&logoColor=00ff41" /></a>
-  <a href="https://github.com/Radarr/Radarr"><img src="https://img.shields.io/badge/Radarr-000000?style=for-the-badge&logo=radarr&logoColor=00ff41" /></a>
-  <a href="https://github.com/Prowlarr/Prowlarr"><img src="https://img.shields.io/badge/Prowlarr-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/lavx/bazarr"><img src="https://img.shields.io/badge/Bazarr-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/seerr-team/seerr"><img src="https://img.shields.io/badge/Seerr-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/transmission/transmission"><img src="https://img.shields.io/badge/Transmission-000000?style=for-the-badge&logo=transmission&logoColor=00ff41" /></a>
-  <a href="https://github.com/Unpackerr/unpackerr"><img src="https://img.shields.io/badge/Unpackerr-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/Suwayomi/Suwayomi-Server"><img src="https://img.shields.io/badge/Suwayomi-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/SamTV12345/PodFetch"><img src="https://img.shields.io/badge/Podfetch-000000?style=for-the-badge&logo=podcastindex&logoColor=00ff41" /></a>
-  <a href="https://github.com/P6g9YHK6/yubal"><img src="https://img.shields.io/badge/yubal-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
+  <a href="https://github.com/jellyfin/jellyfin"><img src="https://img.shields.io/badge/Jellyfin-000000?style=for-the-badge&logo=jellyfin&logoColor=00ff41" alt="Jellyfin" /></a>
+  <a href="https://github.com/Sonarr/Sonarr"><img src="https://img.shields.io/badge/Sonarr-000000?style=for-the-badge&logo=sonarr&logoColor=00ff41" alt="Sonarr" /></a>
+  <a href="https://github.com/Radarr/Radarr"><img src="https://img.shields.io/badge/Radarr-000000?style=for-the-badge&logo=radarr&logoColor=00ff41" alt="Radarr" /></a>
+  <a href="https://github.com/Prowlarr/Prowlarr"><img src="https://img.shields.io/badge/Prowlarr-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Prowlarr" /></a>
+  <a href="https://github.com/lavx/bazarr"><img src="https://img.shields.io/badge/Bazarr-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Bazarr" /></a>
+  <a href="https://github.com/seerr-team/seerr"><img src="https://img.shields.io/badge/Seerr-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Seerr" /></a>
+  <a href="https://github.com/transmission/transmission"><img src="https://img.shields.io/badge/Transmission-000000?style=for-the-badge&logo=transmission&logoColor=00ff41" alt="Transmission" /></a>
+  <a href="https://github.com/Unpackerr/unpackerr"><img src="https://img.shields.io/badge/Unpackerr-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Unpackerr" /></a>
+  <a href="https://github.com/Suwayomi/Suwayomi-Server"><img src="https://img.shields.io/badge/Suwayomi-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Suwayomi" /></a>
+  <a href="https://github.com/SamTV12345/PodFetch"><img src="https://img.shields.io/badge/Podfetch-000000?style=for-the-badge&logo=podcastindex&logoColor=00ff41" alt="Podfetch" /></a>
+  <a href="https://github.com/P6g9YHK6/yubal"><img src="https://img.shields.io/badge/yubal-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="yubal" /></a>
 </p>
 
 <p align="center">
   <sub><code>personal cloud</code></sub><br/>
-  <a href="https://github.com/immich-app/immich"><img src="https://img.shields.io/badge/Immich-000000?style=for-the-badge&logo=immich&logoColor=00ff41" /></a>
-  <a href="https://github.com/nextcloud/server"><img src="https://img.shields.io/badge/Nextcloud-000000?style=for-the-badge&logo=nextcloud&logoColor=00ff41" /></a>
-  <a href="https://github.com/CollaboraOnline/online"><img src="https://img.shields.io/badge/Collabora-000000?style=for-the-badge&logo=collaboraonline&logoColor=00ff41" /></a>
-  <a href="https://github.com/syncthing/syncthing"><img src="https://img.shields.io/badge/Syncthing-000000?style=for-the-badge&logo=syncthing&logoColor=00ff41" /></a>
-  <a href="https://github.com/gilbertchen/duplicacy"><img src="https://img.shields.io/badge/Duplicacy-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
+  <a href="https://github.com/immich-app/immich"><img src="https://img.shields.io/badge/Immich-000000?style=for-the-badge&logo=immich&logoColor=00ff41" alt="Immich" /></a>
+  <a href="https://github.com/nextcloud/server"><img src="https://img.shields.io/badge/Nextcloud-000000?style=for-the-badge&logo=nextcloud&logoColor=00ff41" alt="Nextcloud" /></a>
+  <a href="https://github.com/CollaboraOnline/online"><img src="https://img.shields.io/badge/Collabora-000000?style=for-the-badge&logo=collaboraonline&logoColor=00ff41" alt="Collabora" /></a>
+  <a href="https://github.com/syncthing/syncthing"><img src="https://img.shields.io/badge/Syncthing-000000?style=for-the-badge&logo=syncthing&logoColor=00ff41" alt="Syncthing" /></a>
+  <a href="https://github.com/gilbertchen/duplicacy"><img src="https://img.shields.io/badge/Duplicacy-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Duplicacy" /></a>
 </p>
 
 <p align="center">
   <sub><code>smart home</code></sub><br/>
-  <a href="https://github.com/home-assistant/core"><img src="https://img.shields.io/badge/Home%20Assistant-000000?style=for-the-badge&logo=homeassistant&logoColor=00ff41" /></a>
+  <a href="https://github.com/home-assistant/core"><img src="https://img.shields.io/badge/Home%20Assistant-000000?style=for-the-badge&logo=homeassistant&logoColor=00ff41" alt="Home Assistant" /></a>
 </p>
 
 <p align="center">
   <sub><code>car / tracking</code></sub><br/>
-  <a href="https://github.com/teslamate-org/teslamate"><img src="https://img.shields.io/badge/TeslaMate-000000?style=for-the-badge&logo=tesla&logoColor=00ff41" /></a>
-  <a href="https://github.com/P6g9YHK6/GoogleFindMyToolsWebUi"><img src="https://img.shields.io/badge/GoogleFindMyTools-000000?style=for-the-badge&logo=google&logoColor=00ff41" /></a>
-  <a href="https://github.com/kercre123/wire-pod"><img src="https://img.shields.io/badge/wire--pod-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
+  <a href="https://github.com/teslamate-org/teslamate"><img src="https://img.shields.io/badge/TeslaMate-000000?style=for-the-badge&logo=tesla&logoColor=00ff41" alt="TeslaMate" /></a>
+  <a href="https://github.com/P6g9YHK6/GoogleFindMyToolsWebUi"><img src="https://img.shields.io/badge/GoogleFindMyTools-000000?style=for-the-badge&logo=google&logoColor=00ff41" alt="GoogleFindMyTools" /></a>
+  <a href="https://github.com/kercre123/wire-pod"><img src="https://img.shields.io/badge/wire--pod-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="wire-pod" /></a>
 </p>
 
 <p align="center">
   <sub><code>network / edge</code></sub><br/>
-  <a href="https://github.com/fosrl/pangolin"><img src="https://img.shields.io/badge/Pangolin-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/crowdsecurity/crowdsec"><img src="https://img.shields.io/badge/CrowdSec-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/AdguardTeam/AdGuardHome"><img src="https://img.shields.io/badge/AdGuard%20Home-000000?style=for-the-badge&logo=adguard&logoColor=00ff41" /></a>
-  <a href="https://github.com/lemker/unifi-os-server"><img src="https://img.shields.io/badge/UniFi%20OS-000000?style=for-the-badge&logo=ubiquiti&logoColor=00ff41" /></a>
+  <a href="https://github.com/fosrl/pangolin"><img src="https://img.shields.io/badge/Pangolin-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Pangolin" /></a>
+  <a href="https://github.com/crowdsecurity/crowdsec"><img src="https://img.shields.io/badge/CrowdSec-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="CrowdSec" /></a>
+  <a href="https://github.com/AdguardTeam/AdGuardHome"><img src="https://img.shields.io/badge/AdGuard%20Home-000000?style=for-the-badge&logo=adguard&logoColor=00ff41" alt="AdGuard Home" /></a>
+  <a href="https://github.com/lemker/unifi-os-server"><img src="https://img.shields.io/badge/UniFi%20OS-000000?style=for-the-badge&logo=ubiquiti&logoColor=00ff41" alt="UniFi OS" /></a>
 </p>
 
 <p align="center">
   <sub><code>observability</code></sub><br/>
-  <a href="https://github.com/prometheus/prometheus"><img src="https://img.shields.io/badge/Prometheus-000000?style=for-the-badge&logo=prometheus&logoColor=00ff41" /></a>
-  <a href="https://github.com/grafana/grafana"><img src="https://img.shields.io/badge/Grafana-000000?style=for-the-badge&logo=grafana&logoColor=00ff41" /></a>
-  <a href="https://github.com/gethomepage/homepage"><img src="https://img.shields.io/badge/Homepage-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/grafana/loki"><img src="https://img.shields.io/badge/Loki-000000?style=for-the-badge&logo=grafana&logoColor=00ff41" /></a>
-  <a href="https://github.com/grafana/alloy"><img src="https://img.shields.io/badge/Alloy-000000?style=for-the-badge&logo=grafana&logoColor=00ff41" /></a>
-  <a href="https://github.com/google/cadvisor"><img src="https://img.shields.io/badge/cAdvisor-000000?style=for-the-badge&logo=docker&logoColor=00ff41" /></a>
-  <a href="https://github.com/louislam/uptime-kuma"><img src="https://img.shields.io/badge/Uptime%20Kuma-000000?style=for-the-badge&logo=uptimekuma&logoColor=00ff41" /></a>
+  <a href="https://github.com/prometheus/prometheus"><img src="https://img.shields.io/badge/Prometheus-000000?style=for-the-badge&logo=prometheus&logoColor=00ff41" alt="Prometheus" /></a>
+  <a href="https://github.com/grafana/grafana"><img src="https://img.shields.io/badge/Grafana-000000?style=for-the-badge&logo=grafana&logoColor=00ff41" alt="Grafana" /></a>
+  <a href="https://github.com/gethomepage/homepage"><img src="https://img.shields.io/badge/Homepage-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="Homepage" /></a>
+  <a href="https://github.com/grafana/loki"><img src="https://img.shields.io/badge/Loki-000000?style=for-the-badge&logo=grafana&logoColor=00ff41" alt="Loki" /></a>
+  <a href="https://github.com/grafana/alloy"><img src="https://img.shields.io/badge/Alloy-000000?style=for-the-badge&logo=grafana&logoColor=00ff41" alt="Alloy" /></a>
+  <a href="https://github.com/google/cadvisor"><img src="https://img.shields.io/badge/cAdvisor-000000?style=for-the-badge&logo=docker&logoColor=00ff41" alt="cAdvisor" /></a>
+  <a href="https://github.com/louislam/uptime-kuma"><img src="https://img.shields.io/badge/Uptime%20Kuma-000000?style=for-the-badge&logo=uptimekuma&logoColor=00ff41" alt="Uptime Kuma" /></a>
 </p>
 
 <p align="center">
   <sub><code>devops</code></sub><br/>
-  <a href="https://codeberg.org/forgejo/forgejo"><img src="https://img.shields.io/badge/Forgejo-000000?style=for-the-badge&logo=forgejo&logoColor=00ff41" /></a>
-  <a href="https://code.forgejo.org/forgejo/runner"><img src="https://img.shields.io/badge/Forgejo%20Runner-000000?style=for-the-badge&logo=forgejo&logoColor=00ff41" /></a>
-  <a href="https://github.com/portainer/portainer"><img src="https://img.shields.io/badge/Portainer-000000?style=for-the-badge&logo=portainer&logoColor=00ff41" /></a>
+  <a href="https://codeberg.org/forgejo/forgejo"><img src="https://img.shields.io/badge/Forgejo-000000?style=for-the-badge&logo=forgejo&logoColor=00ff41" alt="Forgejo" /></a>
+  <a href="https://code.forgejo.org/forgejo/runner"><img src="https://img.shields.io/badge/Forgejo%20Runner-000000?style=for-the-badge&logo=forgejo&logoColor=00ff41" alt="Forgejo Runner" /></a>
+  <a href="https://github.com/portainer/portainer"><img src="https://img.shields.io/badge/Portainer-000000?style=for-the-badge&logo=portainer&logoColor=00ff41" alt="Portainer" /></a>
 </p>
 
 </details>
@@ -199,6 +209,11 @@ root@p6g9yhk6:~$ █
 <p align="center">
   <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/output/stats.svg" alt="system diagnostics" />
   <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/output/langs.svg" alt="payload composition" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/output/top.svg" alt="most starred repos" />
+  <img src="https://raw.githubusercontent.com/P6g9YHK6/P6g9YHK6/output/releases.svg" alt="latest releases" />
 </p>
 
 <p align="center">
@@ -230,7 +245,7 @@ root@p6g9yhk6:~$ █
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:003b00,50:001a00,100:000000&height=140&section=footer" />
+  <img src="assets/footer.svg" alt="" />
 </p>
 
 <!---

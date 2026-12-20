@@ -6,8 +6,9 @@ import datetime
 import json
 import os
 import sys
-import urllib.error
+import time
 import urllib.request
+import xml.etree.ElementTree as ET
 from html import escape
 from zoneinfo import ZoneInfo
 
@@ -40,7 +41,10 @@ query($login: String!) {
         name
         isFork
         stargazerCount
-        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+        releases(first: 1, orderBy: {field: CREATED_AT, direction: DESC}) {
+          nodes { tagName publishedAt }
+        }
+        languages(first: 20, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name } }
         }
       }
@@ -73,6 +77,8 @@ FORGEJO_DAYS = "https://raw.githubusercontent.com/{user}/{user}/forgejo-data/for
 
 # law texts in markdown, they drown out every real language
 LANGS_SKIP_PREFIX = "lex-helvetica"
+# mostly upstream code, but github does not flag them as forks
+LANGS_SKIP = {"panda", "SunnyPilot-TeslaHW1"}
 
 
 def fetch(user, token, query=QUERY, **variables):
@@ -101,12 +107,16 @@ def github_days(user, token):
 
 
 def forgejo_days(user):
-    try:
-        with urllib.request.urlopen(FORGEJO_DAYS.format(user=user), timeout=30) as r:
-            return json.load(r)
-    except (urllib.error.URLError, ValueError) as e:
-        print(f"no forgejo days, github only: {e}", file=sys.stderr)
-        return {}
+    # no fallback: failing here skips the publish step, so the last good cards stay up
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(FORGEJO_DAYS.format(user=user), timeout=30) as r:
+                return json.load(r)
+        except (OSError, ValueError) as e:
+            error = e
+            if attempt < 2:
+                time.sleep(5)
+    raise SystemExit(f"no forgejo days, keeping the previous cards: {error}")
 
 
 def frame(width, height, title, inner):
@@ -137,15 +147,16 @@ def frame(width, height, title, inner):
 """
 
 
-def stats_card(u, merged):
+def stats_card(u, merged, forgejo):
     cc = u["contributionsCollection"]
     year = [d["date"] for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
     repos = [r for r in u["repositories"]["nodes"] if not r["isFork"]]
     rows = [
         ("stars.collected", sum(r["stargazerCount"] for r in u["repositories"]["nodes"])),
-        ("commits.this_year", cc["totalCommitContributions"] + cc["restrictedContributionsCount"]),
-        ("pull_requests", cc["totalPullRequestContributions"]),
-        ("issues.opened", cc["totalIssueContributions"]),
+        ("commits.365d", cc["totalCommitContributions"]),
+        ("private+forgejo.365d", cc["restrictedContributionsCount"] + sum(forgejo.get(d, 0) for d in year)),
+        ("pull_requests.365d", cc["totalPullRequestContributions"]),
+        ("issues.opened.365d", cc["totalIssueContributions"]),
         ("contributions.365d", sum(merged.get(d, 0) for d in year)),
         ("repos.original", len(repos)),
         ("agents.following", u["followers"]["totalCount"]),
@@ -160,19 +171,22 @@ def stats_card(u, merged):
             f'<text x="330" y="{y}" class="v" text-anchor="end">{v:,}</text></g>'
         )
     out.append(f'<text x="20" y="{82 + len(rows) * 22 + 4}" class="m">[ok] no anomalies found (lie)</text>')
-    return frame(350, 260, "▓▒░ system diagnostics", "\n".join(out))
+    return frame(350, 282, "▓▒░ system diagnostics", "\n".join(out))
 
 
 def langs_card(u):
     totals = {}
     for r in u["repositories"]["nodes"]:
-        if r["isFork"] or r["name"].startswith(LANGS_SKIP_PREFIX):
+        if r["isFork"] or r["name"] in LANGS_SKIP or r["name"].startswith(LANGS_SKIP_PREFIX):
             continue
         for e in r["languages"]["edges"]:
             totals[e["node"]["name"]] = totals.get(e["node"]["name"], 0) + e["size"]
-    top = sorted(totals.items(), key=lambda kv: kv[1], reverse=True)[:7]
+    ranked = sorted(totals.items(), key=lambda kv: kv[1], reverse=True)
+    top, rest = ranked[:7], sum(v for _, v in ranked[7:])
+    if rest:
+        top.append(("other", rest))
     whole = sum(v for _, v in top) or 1
-    shades = ["#00ff41", "#00d936", "#00b82e", "#009625", "#00751d", "#005a16", "#00410f"]
+    shades = ["#00ff41", "#00d936", "#00b82e", "#009625", "#00751d", "#005a16", "#00410f", MUTED]
     out = []
     x = 20.0
     for i, (name, size) in enumerate(top):
@@ -190,7 +204,40 @@ def langs_card(u):
             f'<text x="150" y="{y}" class="v" font-size="11">{bar}</text>'
             f'<text x="330" y="{y}" class="l" text-anchor="end">{pct:.1f}%</text></g>'
         )
-    return frame(350, 260, "▓▒░ payload composition", "\n".join(out))
+    return frame(350, 282, "▓▒░ payload composition", "\n".join(out))
+
+
+def clip(text, width):
+    return escape(text if len(text) <= width else text[: width - 1] + "…")
+
+
+def top_card(u):
+    repos = sorted(u["repositories"]["nodes"], key=lambda r: r["stargazerCount"], reverse=True)[:6]
+    peak = max((r["stargazerCount"] for r in repos), default=0) or 1
+    out = []
+    for i, r in enumerate(repos):
+        y = 82 + i * 22
+        out.append(
+            f'<g class="in" style="animation-delay:{i * 120}ms">'
+            f'<text x="20" y="{y}" class="l">{clip(r["name"], 23)}</text>'
+            f'<rect x="212" y="{y - 9}" width="{70 * r["stargazerCount"] / peak:.1f}" height="9" fill="{GREEN}"/>'
+            f'<text x="330" y="{y}" class="v" text-anchor="end">★ {r["stargazerCount"]}</text></g>'
+        )
+    return frame(350, 210, "▓▒░ most wanted", "\n".join(out))
+
+
+def releases_card(u):
+    rel = [(n["publishedAt"], r["name"], n["tagName"]) for r in u["repositories"]["nodes"] for n in r["releases"]["nodes"] if n["publishedAt"]]
+    out = []
+    for i, (date, name, tag) in enumerate(sorted(rel, reverse=True)[:6]):
+        y = 82 + i * 22
+        out.append(
+            f'<g class="in" style="animation-delay:{i * 120}ms">'
+            f'<text x="20" y="{y}" class="l">{clip(name, 20)}</text>'
+            f'<text x="186" y="{y}" class="v" style="font-size:11px">{clip(tag, 10)}</text>'
+            f'<text x="330" y="{y}" class="m" text-anchor="end">{date[:10]}</text></g>'
+        )
+    return frame(350, 210, "▓▒░ latest drops", "\n".join(out))
 
 
 def activity_card(u, merged):
@@ -267,15 +314,20 @@ def main():
     token = os.environ["GITHUB_TOKEN"]
     u = fetch(user, token)
     days = github_days(user, token)
-    for d, c in forgejo_days(user).items():
+    forgejo = forgejo_days(user)
+    for d, c in forgejo.items():
         days[d] = days.get(d, 0) + c
     os.makedirs(out, exist_ok=True)
     cards = (
-        ("stats.svg", stats_card(u, days)),
+        ("stats.svg", stats_card(u, days, forgejo)),
         ("langs.svg", langs_card(u)),
+        ("top.svg", top_card(u)),
+        ("releases.svg", releases_card(u)),
         ("activity.svg", activity_card(u, days)),
         ("streak.svg", streak_card(days)),
     )
+    for _, svg in cards:
+        ET.fromstring(svg)  # a malformed card should fail the run, not get published
     for name, svg in cards:
         with open(os.path.join(out, name), "w", encoding="utf-8") as f:
             f.write(svg)
