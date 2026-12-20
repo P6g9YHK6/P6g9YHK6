@@ -37,6 +37,7 @@ query($login: String!) {
     repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC) {
       totalCount
       nodes {
+        name
         isFork
         stargazerCount
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
@@ -68,6 +69,10 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
 TZ = ZoneInfo("Europe/Zurich")
 # daily forgejo counts, pushed here from the homelab by the streak-feed job on forgejo
 FORGEJO_DAYS = "https://raw.githubusercontent.com/{user}/{user}/forgejo-data/forgejo-days.json"
+
+
+# law texts in markdown, they drown out every real language
+LANGS_SKIP_PREFIX = "lex-helvetica"
 
 
 def fetch(user, token, query=QUERY, **variables):
@@ -161,7 +166,7 @@ def stats_card(u, merged):
 def langs_card(u):
     totals = {}
     for r in u["repositories"]["nodes"]:
-        if r["isFork"]:
+        if r["isFork"] or r["name"].startswith(LANGS_SKIP_PREFIX):
             continue
         for e in r["languages"]["edges"]:
             totals[e["node"]["name"]] = totals.get(e["node"]["name"], 0) + e["size"]
