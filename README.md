@@ -97,10 +97,6 @@ root@p6g9yhk6:~$ █
 | 🔳 | [**qrTOtext**](https://github.com/P6g9YHK6/qrTOtext) <sub>`archived`</sub> | screengrab ➜ QR decode ➜ clipboard, on repeat, at scale |
 | 🏷️ | [**TiletoNextcloud**](https://github.com/P6g9YHK6/TiletoNextcloud) <sub>`archived`</sub> | Tile trackers ➜ Nextcloud PhoneTrack. retired in favour of [GoogleFindMyToolsWebUi](https://github.com/P6g9YHK6/GoogleFindMyToolsWebUi). |
 
-<p align="center">
-  <a href="https://github.com/P6g9YHK6/Miroir"><img src="https://raw.githubusercontent.com/P6g9YHK6/Miroir/HEAD/graphics/hero.png" width="600" alt="Miroir streaming a phone screen to a browser" /></a>
-</p>
-
 ---
 
 <h2 align="center">⟦ ▪▪▪ /// ARSENAL /// ▪▪▪ ⟧</h2>
