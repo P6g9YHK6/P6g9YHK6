@@ -81,17 +81,12 @@ root@p6g9yhk6:~$ █
 | 🧩 | [**trmm-vscode**](https://github.com/P6g9YHK6/trmm-vscode) | sync Tactical RMM scripts, snippets and report templates between the API and VS Code. on the [Marketplace](https://marketplace.visualstudio.com/items?itemName=P6g9YHK6.trmm-vscode) and [Open VSX](https://open-vsx.org/extension/P6g9YHK6/trmm-vscode). |
 | 🌐 | [**rdap-ps**](https://github.com/P6g9YHK6/rdap-ps) | RDAP lookups from PowerShell, because WHOIS is dying |
 
-### `0x04` &nbsp;⟶&nbsp; LAW
-
-| `>_` | transmission | what it does |
-|:---:|:---|:---|
-| ⚖️ | [**lex-helvetica**](https://github.com/P6g9YHK6/lex-helvetica) · [de](https://github.com/P6g9YHK6/lex-helvetica-de) · [fr](https://github.com/P6g9YHK6/lex-helvetica-fr) · [it](https://github.com/P6g9YHK6/lex-helvetica-it) · [rm](https://github.com/P6g9YHK6/lex-helvetica-rm) · [en](https://github.com/P6g9YHK6/lex-helvetica-en) | Swiss federal and cantonal law as git history, every version since 1564. upcoming law waits as pull requests. yes, you can git blame the constitution. [browse it](https://p6g9yhk6.github.io/lex-helvetica/). |
-
-### `0x05` &nbsp;⟶&nbsp; ░C░H░A░O░S░
+### `0x04` &nbsp;⟶&nbsp; ░C░H░A░O░S░
 
 | `>_` | transmission | what it does |
 |:---:|:---|:---|
 | 🪞 | [**Miroir**](https://github.com/P6g9YHK6/Miroir) | stream your Android screen to any browser on the LAN. no cloud. no account. |
+| ⚖️ | [**lex-helvetica**](https://github.com/P6g9YHK6/lex-helvetica) · [de](https://github.com/P6g9YHK6/lex-helvetica-de) · [fr](https://github.com/P6g9YHK6/lex-helvetica-fr) · [it](https://github.com/P6g9YHK6/lex-helvetica-it) · [rm](https://github.com/P6g9YHK6/lex-helvetica-rm) · [en](https://github.com/P6g9YHK6/lex-helvetica-en) | Swiss federal and cantonal law as git history, every version since 1564. upcoming law waits as pull requests. yes, you can git blame the constitution. [browse it](https://p6g9yhk6.github.io/lex-helvetica/). |
 | 🎧 | [**SpotifyRipper**](https://github.com/P6g9YHK6/SpotifyRipper) <sub>`archived`</sub> | an overly complicated and overengineered mess. proudly. retired in favour of [my customised yubal fork](https://github.com/P6g9YHK6/yubal). |
 | 🎮 | [**DeadlockServerBot**](https://github.com/P6g9YHK6/DeadlockServerBot) <sub>`archived`</sub> | one of the go-to Deadlock server managers back when the game was still an open secret. retired once official servers went live. |
 | 🔳 | [**qrTOtext**](https://github.com/P6g9YHK6/qrTOtext) <sub>`archived`</sub> | screengrab ➜ QR decode ➜ clipboard, on repeat, at scale |
