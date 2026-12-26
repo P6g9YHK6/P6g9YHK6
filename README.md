@@ -70,6 +70,7 @@ root@p6g9yhk6:~$ █
 | 📰 | [**DockFeed**](https://github.com/P6g9YHK6/DockFeed) | one Atom feed with release notes for every container on your Docker host |
 | ✉️ | [**roundcube-relay_tracking**](https://github.com/P6g9YHK6/roundcube-relay_tracking) | per-recipient delivery tracking in Roundcube for 11 SMTP relays |
 | ☁️ | [**fu_cloudflare**](https://github.com/P6g9YHK6/fu_cloudflare) | Tiny Tiny RSS plugin that walks straight through Cloudflare via FlareSolverr |
+| 📺 | [**pipepipe-ttrss**](https://github.com/P6g9YHK6/pipepipe-ttrss) | unread YouTube videos from Tiny Tiny RSS, as subscriptions in PipePipe. watched means read. |
 | 🖨️ | [**OctoPrint-PSUControl-HomeAssistant**](https://github.com/P6g9YHK6/OctoPrint-PSUControl-HomeAssistant) <sub>`fork`</sub> | lets OctoPrint flip the printer's power through Home Assistant. upstream died, so I adopted it. |
 | 💾 | [**UnraidBackuptoFTP**](https://gist.github.com/P6g9YHK6/03672e9ec11f87682b35286405545bc4) <sub>`gist`</sub> | tarball the Unraid boot drive and yeet it to FTP |
 
